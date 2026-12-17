@@ -1,0 +1,33 @@
+{
+  "name": "cagelookup-mcp",
+  "version": "1.0.0",
+  "description": "CAGELookup: SAM.gov CAGE code and UEI lookup, exclusions check and new federal contractors. MCP stdio bridge.",
+  "mcpName": "com.cagelookup/sam-cage-lookup",
+  "bin": {
+    "cagelookup-mcp": "bin/cagelookup-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sam-gov",
+    "cage-code",
+    "uei",
+    "exclusions",
+    "federal-contractors",
+    "govcon",
+    "cagelookup"
+  ],
+  "homepage": "https://cagelookup.com/cage-code-api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/cagelookup-mcp.git"
+  },
+  "license": "MIT"
+}

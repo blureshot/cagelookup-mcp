@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cagelookup/sam-cage-lookup",
+  "title": "CAGELookup SAM.gov CAGE and UEI Lookup",
+  "description": "SAM.gov CAGE code and UEI lookup, exclusions check and newly registered federal contractors.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cagelookup.com/cage-code-api/",
+  "icons": [
+    {
+      "src": "https://cagelookup.com/static/img/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cagelookup.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <CAGELookup API key>. Without it the free tools work with a daily limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/cagelookup-mcp",
+    "source": "github"
+  }
+}
