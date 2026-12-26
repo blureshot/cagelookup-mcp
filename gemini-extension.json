@@ -1,0 +1,10 @@
+{
+  "name": "cagelookup",
+  "description": "CAGELookup: SAM.gov CAGE code and UEI lookup, exclusions check and new federal contractors.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "cagelookup": {
+      "httpUrl": "https://cagelookup.com/mcp"
+    }
+  }
+}

@@ -130,6 +130,14 @@ This repository contains a small stdio bridge to the hosted server, built on [mc
 
 `CAGELOOKUP_API_KEY` is optional. `CAGELOOKUP_MCP_URL` overrides the endpoint.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/blureshot/cagelookup-mcp
+```
+
+The extension manifest `gemini-extension.json` connects Gemini CLI to the remote endpoint.
+
 ## Example prompts
 
 - Look up CAGE code 4M864 and tell me if the registration is active.
