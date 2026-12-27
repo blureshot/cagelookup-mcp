@@ -1,5 +1,7 @@
 # CAGELookup MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blureshot-cagelookup-mcp-cad84d38/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blureshot-cagelookup-mcp-cad84d38)
+
 [CAGELookup](https://cagelookup.com/?utm_source=github&utm_medium=readme&utm_campaign=cagelookup-mcp) returns the public SAM.gov registration of a federal contractor by CAGE code or UEI (legal name, status, expiration, NAICS, SBA certifications) and checks the party against the active SAM.gov exclusions list. It also lists newly registered entities.
 
 - **Remote endpoint (Streamable HTTP):** `https://cagelookup.com/mcp`
