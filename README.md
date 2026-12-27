@@ -107,6 +107,10 @@ OpenCode (`opencode.json`):
 
 Claude (claude.ai, Desktop): Settings, Connectors, Add custom connector, URL `https://cagelookup.com/mcp`.
 
+### Cline
+
+Cline can install this server from [llms-install.md](llms-install.md). It adds the remote endpoint to `cline_mcp_settings.json` with `"type": "streamableHttp"`.
+
 ### Local stdio (for clients without remote MCP support)
 
 This repository contains a small stdio bridge to the hosted server, built on [mcp-remote](https://github.com/geelen/mcp-remote):
